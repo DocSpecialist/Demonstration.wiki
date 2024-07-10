@@ -31,4 +31,20 @@ Example:
 |Reference| Use it to provide additional information, such as a table with reference values, or additional information|
 
 
+***
+
+
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
+
+
+
+
+
+
+
 
