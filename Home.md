@@ -10,8 +10,11 @@ Welcome to the Demonstration wiki!
 ***
 * To create Headings, type the title then select the Heading level from the toolbar above. GH inserts the pound symbol(s) in front of the text you typed.
 
+***
+
+
 |col1|col2|col3|
-|col1 test|col2 text|col3 text|
+|col1 text|col2 text|col3 text|
 
 |Information type | Description|
 
