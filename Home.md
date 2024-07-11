@@ -52,6 +52,7 @@ Example:
 EXAMPLE:
 
 |Information type| Description|
+
 ---|---|---
 
 |Concept | Use it to provide conceptual information, answering the question "What is this?"|
