@@ -14,7 +14,7 @@ _In this section provide information on the expected result, once the user perfo
 **Example**
 _In this section example on performing the steps to achieve the expected result._
 
-## Reference
+### Reference
 ### Summary
 _In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
 
