@@ -1,6 +1,6 @@
 Welcome to the Demonstration wiki!
 
-[rashtay@yahoo.com][mailto:rashtay@yahoo.com]
+rashtay@yahoo.com mailto:rashtay@yahoo.com
 
 
 
